@@ -1,2 +1,0 @@
-Description: Use ElasticSearch to quickly search and filter data.
-Idea: Implement a quick database search (startups, investors, projects) using ElasticSearch to ensure performance even with large amounts of data.
