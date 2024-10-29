@@ -1,4 +1,4 @@
-#What Went Well
+# What Went Well
  - new tech skills;
  - new interesting tasks;
  - teamwork and collaboration;
@@ -7,7 +7,7 @@
 
 ---
 
-#What Needs Improvement
+# What Needs Improvement
  - attention to merging PRs, fixing conflicts;
  - lack of time;
  - lack of testing experience;
